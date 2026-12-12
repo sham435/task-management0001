@@ -1,5 +1,5 @@
 {
-  "name": "sham435",
+  "name": "Shams Task Management App",
   "site": {
     "installCommand": "npm install",
     "buildCommand": "npm run build",

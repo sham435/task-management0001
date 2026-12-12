@@ -1,4 +1,4 @@
-# sham435
+# Shams Task Management App
 
 A task-management board app (Boards → Groups → Items, with table / kanban / calendar views) — a Vite + React project connected to its deployed backend.
 
